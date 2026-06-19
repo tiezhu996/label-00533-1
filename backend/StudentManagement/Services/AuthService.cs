@@ -80,7 +80,7 @@ public class AuthService : IAuthService
             throw new BusinessException("用户名已存在");
         }
 
-        // 创建用户，状态为待审核
+        // 创建用户
         var user = new SysUser
         {
             Username = request.Username,
