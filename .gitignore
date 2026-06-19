@@ -1,0 +1,24 @@
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backend
+backend/StudentManagement/bin/
+backend/StudentManagement/obj/
+backend/StudentManagement/Data/*.dat
+
+# Frontend
+frontend-admin/node_modules/
+frontend-admin/dist/
+
+# Docker
+docker-compose.override.yml

@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+  overflow: hidden;
+}
+
+// 弹窗打开时防止页面滚动条抖动
+body.el-popup-parent--hidden {
+  overflow: hidden !important;
+  padding-right: 0 !important;
+}
+
+// 弹窗内容区域不显示滚动条
+.el-dialog__body {
+  overflow: visible;
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #dcdfe6;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f5f7fa;
+}
+
+// 表格样式优化
+.el-table {
+  .el-table__header th {
+    background-color: #f5f7fa !important;
+  }
+
+  .el-table__body td {
+    background-color: #fff;
+  }
+
+  // 固定列背景色统一
+  .el-table-fixed-column--right {
+    background-color: inherit !important;
+  }
+
+  .el-table__header-wrapper {
+    .el-table-fixed-column--right {
+      background-color: #f5f7fa !important;
+    }
+  }
+
+  .el-table__body-wrapper {
+    .el-table-fixed-column--right {
+      background-color: #fff !important;
+    }
+  }
+
+  // 斑马纹行的固定列
+  .el-table__row--striped {
+    .el-table-fixed-column--right {
+      background-color: #fafafa !important;
+    }
+  }
+}
+
+// 分页样式
+.pagination-container {
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 0 0;
+}
+
+// 搜索表单样式
+.search-form {
+  margin-bottom: 10px;
+  padding: 12px;
+  background-color: #fff;
+  border-radius: 4px;
+
+  .el-form-item {
+    margin-bottom: 12px;
+  }
+
+  .search-btns {
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 12px;
+
+    .el-button {
+      margin-right: 8px;
+    }
+  }
+}
+
+// 页面容器
+.page-container {
+  padding: 10px;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 60px);
+}
+
+// 卡片样式
+.content-card {
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+// 表格头部
+.table-header {
+  margin-bottom: 10px;
+}
+
+// 响应式适配
+@media screen and (max-width: 768px) {
+  .page-container {
+    padding: 8px;
+  }
+
+  .search-form {
+    padding: 10px;
+    margin-bottom: 8px;
+
+    .el-form-item {
+      .el-form-item__label {
+        width: 70px !important;
+        text-align: right;
+      }
+    }
+
+    .search-btns {
+      padding-bottom: 0;
+      
+      .el-button {
+        width: 100%;
+        margin-right: 0;
+      }
+    }
+  }
+
+  .content-card {
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .pagination-container {
+    justify-content: center;
+    padding: 10px 0 0;
+    
+    .el-pagination {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+
+  // 表格响应式 - 允许横向滚动
+  .el-table {
+    font-size: 12px;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page-container {
+    padding: 6px;
+  }
+
+  .search-form {
+    padding: 8px;
+  }
+
+  .content-card {
+    padding: 8px;
+  }
+
+  .table-header {
+    .el-button {
+      width: 100%;
+    }
+  }
+}
