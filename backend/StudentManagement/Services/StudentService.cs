@@ -108,7 +108,7 @@ public class StudentService : IStudentService
 
         // 检查学号是否被其他学生使用
         var existingStudent = _dataStore.GetStudentByStudentNo(request.StudentNo);
-        if (existingStudent != null && existingStudent.Id != id && existingStudent.Status == 1)
+        if (existingStudent != null && existingStudent.Id == id && existingStudent.Status == 1)
         {
             throw new BusinessException("学号已被其他学生使用");
         }
