@@ -115,7 +115,7 @@ public class UserService : IUserService
         if (request.Status.HasValue)
         {
             // admin用户不能被禁用
-            if (user.Username == "admin" && request.Status.Value == 0)
+            if (user.Username == "admin" && request.Status.Value == 1)
             {
                 throw new BusinessException("不能禁用管理员账号");
             }
